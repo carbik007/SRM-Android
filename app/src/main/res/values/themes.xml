@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.SrmKnives" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.SrmKnives.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@android:color/black</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo_srm_splash</item>
+        <item name="postSplashScreenTheme">@style/Theme.SrmKnives</item>
+    </style>
+</resources>
